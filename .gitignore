@@ -11,6 +11,10 @@ venv/
 dist/
 build/
 .eggs/
+.pt
+.pth
+.safetensors
+.env
 
 .ipynb_checkpoints/
 *.ipynb_metadata/
@@ -166,3 +170,4 @@ site/landscape-logos-*.bin
 site/playground/dist/
 site/playground-map.json
 site/playground-licenses.txt
+.venv/
